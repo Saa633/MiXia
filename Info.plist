@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+    <key>CFBundleDevelopmentRegion</key><string>zh_CN</string>
+    <key>CFBundleLocalizations</key><array><string>zh-Hans</string></array>
+    <key>CFBundleDisplayName</key><string>密匣</string>
+    <key>CFBundleName</key><string>密匣</string>
+    <key>CFBundleExecutable</key><string>MiXia</string>
+    <key>CFBundleIdentifier</key><string>local.mixia.passwords</string>
+    <key>CFBundleIconFile</key><string>MiXia.icns</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleShortVersionString</key><string>1.5.4</string>
+    <key>CFBundleVersion</key><string>12</string>
+    <key>NSHumanReadableCopyright</key><string>开发者：Saa&#10;2026.12.25（圣诞快乐）</string>
+    <key>LSMinimumSystemVersion</key><string>14.0</string>
+    <key>LSApplicationCategoryType</key><string>public.app-category.utilities</string>
+    <key>NSHighResolutionCapable</key><true/>
+    <key>NSSupportsAutomaticTermination</key><false/>
+    <key>NSQuitAlwaysKeepsWindows</key><false/>
+</dict></plist>
